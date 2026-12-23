@@ -28,7 +28,7 @@ If a change would add a second job to this repo, it belongs somewhere else. Ask 
 1. File an issue saying which apps will use it, and why Desk doesn't already cover it.
 2. Build it from Desk components, with Desk tokens.
 3. Add its catalog entry, with every state.
-4. Run a HIG review (the `hig-review` skill) against Desk's HIG and this repo's HIG.md, and fix what it finds.
+4. Review it against Desk's HIG and this repo's HIG.md, and fix what the review finds.
 5. Open the PR.
 
 ## Status
